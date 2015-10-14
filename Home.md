@@ -1,1 +1,1 @@
-Welcome to the base wiki!
+Old issues are still in the [micro-spotify](/localghost/micro-spotify) repository.
